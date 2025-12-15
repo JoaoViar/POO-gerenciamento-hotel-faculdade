@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="629.0" prefWidth="453.0" style="-fx-background-color: linear-gradient(to bottom, #000000, #8B0000);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CadastroReservaController">
+    <children>
+        <Pane layoutX="59.0" layoutY="15.0" prefHeight="587.0" prefWidth="344.0" style="-fx-background-color: #fff;">
+            <children>
+                <Pane layoutX="-5.0" layoutY="-23.0" prefHeight="613.0" prefWidth="354.0" style="-fx-background-color: #fff; -fx-border-color: #000; -fx-border-width: 10; -fx-border-radius: 10; -fx-background-color: 0;">
+                       <Pane layoutX="16.0" layoutY="40.0" prefHeight="515.0" prefWidth="319.0">
+                  <children>
+      
+                                                <VBox layoutY="-16.0" prefHeight="569.0" prefWidth="319.0" spacing="10.0">
+      
+                                                    <Label fx:id="lblApartamento" style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Apartamento: " />
+      
+                                                    <Label text="Responsável:" />
+                                <TextField fx:id="txtResponsavel" maxWidth="300.0" prefHeight="31.0" prefWidth="300.0" style="-fx-background-radius: 12; -fx-border-radius: 12; -fx-border-width: 2; -fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-background-insets: 0, 2; -fx-text-fill: #000;" />
+      
+                                                    <Label text="Telefone:" />
+                                <TextField fx:id="txtTelefone" maxWidth="300.0" prefHeight="31.0" prefWidth="300.0" style="-fx-background-radius: 12; -fx-border-radius: 12; -fx-border-width: 2; -fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-background-insets: 0, 2; -fx-text-fill: #000;" />
+      
+                                                    <Label text="Quantidade de Hóspedes:" />
+                                <TextField fx:id="txtHospedes" maxWidth="300.0" prefHeight="31.0" prefWidth="300.0" style="-fx-background-radius: 12; -fx-border-radius: 12; -fx-border-width: 2; -fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-background-insets: 0, 2; -fx-text-fill: #000;" />
+      
+                                                    <Label text="Preço por Hóspede:" />
+                                <TextField fx:id="txtPreco" maxWidth="300.0" prefHeight="29.0" prefWidth="300.0" style="-fx-background-radius: 12; -fx-border-radius: 12; -fx-border-width: 2; -fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-background-insets: 0, 2; -fx-text-fill: #000;" />
+      
+                                                    <Label text="Data de Entrada:" />
+                                  <DatePicker fx:id="dpEntrada" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2;" />
+      
+                                                    <Label text="Data de Saída:" />
+                                  <DatePicker fx:id="dpSaida" style="-fx-border-width: 2; -fx-border-color: linear-gradient(to right, #C31432, #000000);" />
+      
+                                                    <Label text="Observações:" />
+                                  <TextArea fx:id="txtObservacoes" maxWidth="300.0" prefHeight="80.0" prefWidth="300.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2;" />
+      
+                                                    <HBox alignment="CENTER" prefHeight="115.0" prefWidth="354.0" spacing="20.0">
+                                      <Button onAction="#salvar" prefHeight="33.0" prefWidth="82.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="Salvar" />
+                                      <Button onAction="#excluirReserva" prefHeight="33.0" prefWidth="82.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="Excluir" />
+                                      <Button onAction="#cancelar" prefHeight="33.0" prefWidth="82.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="Cancelar" />
+                                  </HBox>
+                              </VBox>
+                  </children>
+               </Pane>
+                </Pane>
+            </children>
+        </Pane>
+    </children>
+</Pane>

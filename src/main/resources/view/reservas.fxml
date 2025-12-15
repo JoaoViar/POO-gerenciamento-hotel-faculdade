@@ -1,0 +1,2151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefWidth="1190.0" style="-fx-background-color: #fff;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ReservaController">
+<ScrollPane prefHeight="700.0" prefWidth="1190.0" style="-fx-background-color: #fff;">
+        <content>
+            <VBox alignment="TOP_CENTER" prefWidth="1150.0" style="-fx-background-color: #fff;">
+                <children>
+                    <ImageView fitHeight="216.0" fitWidth="434.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                            <Image url="@../imagens/logoHotelBranca1.png" />
+                        </image>
+                    </ImageView>
+                    <DatePicker fx:id="dpData" minHeight="36.0" prefHeight="36.0" prefWidth="304.0">
+                        <VBox.margin>
+                            <Insets top="20.0" />
+                        </VBox.margin>
+                    </DatePicker>
+                    <HBox fx:id="ap1" prefHeight="100.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="14.0" text="1">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="72.0" prefWidth="226.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                                        <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                    <HBox.margin>
+                                       <Insets left="10.0" />
+                                    </HBox.margin>
+                                 </Label>
+                                 <Label fx:id="responsavel1" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                    <HBox.margin>
+                                       <Insets left="6.0" />
+                                    </HBox.margin>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                    <HBox.margin>
+                                       <Insets left="10.0" />
+                                    </HBox.margin>
+                                 </Label>
+                                 <Label fx:id="telefone1" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                    <HBox.margin>
+                                       <Insets left="6.0" />
+                                    </HBox.margin>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="235.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes1" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                    <HBox.margin>
+                                       <Insets left="6.0" />
+                                    </HBox.margin>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede1" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                    <HBox.margin>
+                                       <Insets left="6.0" />
+                                    </HBox.margin>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo1" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo1" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral1" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes1" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar1" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar1" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap2" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="24.0" layoutY="15.0" text="2">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel2" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone2" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes2" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede2" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo2" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo2" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral2" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes2" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar2" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar2" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap3" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="16.0" text="3">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel3" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone3" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes3" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede3" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo3" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo3" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral3" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes3" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar3" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar3" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap4" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="16.0" text="4">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel4" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone4" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes4" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede4" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo4" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo4" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral4" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes4" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar4" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar4" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap5" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="16.0" text="5">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel5" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone5" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes5" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede5" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo5" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo5" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral5" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes5" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar5" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar5" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap6" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="16.0" text="6">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel6" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone6" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes6" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede6" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo6" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo6" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral6" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes6" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar6" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar6" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap7" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="16.0" text="7">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel7" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone7" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes7" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede7" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo7" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo7" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral7" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes7" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar7" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar7" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap8" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="16.0" text="8">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel8" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone8" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes8" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede8" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo8" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo8" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral8" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes8" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar8" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar8" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap9" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="22.0" layoutY="16.0" text="9">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel9" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone9" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes9" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede9" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo9" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo9" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral9" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes9" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar9" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar9" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap10" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="13.0" layoutY="16.0" text="10">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel10" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone10" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes10" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede10" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo10" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo10" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral10" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes10" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar10" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar10" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap11" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="13.0" layoutY="16.0" text="11">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel11" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone11" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes11" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede11" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo11" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo11" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral11" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes11" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar11" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar11" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                    <HBox fx:id="ap12" prefHeight="72.0" prefWidth="1104.0" style="-fx-border-color: linear-gradient(to right, #C31432, #000000); -fx-border-width: 2; -fx-border-radius: 15;">
+                        <VBox.margin>
+                            <Insets left="20.0" top="30.0" />
+                        </VBox.margin>
+                        <children>
+                            <Pane prefHeight="100.0" prefWidth="63.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                        <children>
+                           <Label layoutX="13.0" layoutY="16.0" text="12">
+                              <font>
+                                 <Font name="Bell MT" size="37.0" />
+                              </font>
+                           </Label>
+                        </children>
+                            </Pane>
+                            <VBox prefHeight="96.0" prefWidth="261.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="223.0">
+                              <children>
+                                 <Label text="Responsável:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="responsavel12" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="259.0">
+                              <children>
+                                 <Label text="Telefone:">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="telefone12" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="207.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Quant. Hospedes:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                                <HBox.margin>
+                                                    <Insets left="10.0" right="10.0" />
+                                                </HBox.margin>
+                                            </Text>
+                                 <Label fx:id="quantHospedes12" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Preço Hospede:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                 <Label fx:id="precoHospede12" text="null">
+                                    <font>
+                                       <Font name="Bell MT" size="20.0" />
+                                    </font>
+                                 </Label>
+                                        </children>
+                                        <padding>
+                                            <Insets left="10.0" />
+                                        </padding>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox alignment="CENTER" prefHeight="96.0" prefWidth="152.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Button fx:id="btnConsumo12" mnemonicParsing="false" onAction="#abrirCadastroConsumo" prefHeight="37.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="CONSUMO" />
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalConsumo12" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="96.0" prefWidth="145.0" style="-fx-border-color: linear-gradient(to top, #C31432, #000000); -fx-border-width: 0 2 0 0;">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL">
+                                                <font>
+                                                    <Font name="Bell MT Bold" size="25.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Label fx:id="totalGeral12" text="R$0,00">
+                                    <font>
+                                       <Font name="Bell MT" size="31.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                            </VBox>
+                            <VBox prefHeight="72.0" prefWidth="170.0">
+                                <children>
+                                    <HBox alignment="CENTER" prefHeight="28.0" prefWidth="253.0">
+                                        <children>
+                                            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Observações:">
+                                                <font>
+                                                    <Font name="Bell MT" size="20.0" />
+                                                </font>
+                                            </Text>
+                                        </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                                        <VBox.margin>
+                                            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                                        </VBox.margin>
+                              <children>
+                                 <Label fx:id="observacoes12" text="Observações">
+                                    <font>
+                                       <Font name="Bell MT" size="13.0" />
+                                    </font>
+                                 </Label>
+                              </children>
+                                    </HBox>
+                                </children>
+                                <HBox.margin>
+                                    <Insets />
+                                </HBox.margin>
+                                <opaqueInsets>
+                                    <Insets />
+                                </opaqueInsets>
+                            </VBox>
+                     <VBox prefHeight="72.0" prefWidth="124.0">
+                        <children>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnCadastrar12" mnemonicParsing="false" onAction="#abrirCadastroReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="RESERVAR" />
+                              </children>
+                           </HBox>
+                           <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+                              <children>
+                                 <Button fx:id="btnEditar12" mnemonicParsing="false" onAction="#abrirEditarReserva" prefHeight="29.0" prefWidth="105.0" style="-fx-background-radius: 12; -fx-background-color: linear-gradient(to right, #C31432, #000000); -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+                              </children>
+                           </HBox>
+                        </children>
+                     </VBox>
+                        </children>
+                  <padding>
+                     <Insets bottom="5.0" top="5.0" />
+                  </padding>
+                    </HBox>
+                </children>
+            <padding>
+               <Insets bottom="40.0" />
+            </padding>
+            </VBox>
+        </content>
+      <padding>
+         <Insets bottom="50.0" />
+      </padding>
+    </ScrollPane>
+   <padding>
+      <Insets bottom="20.0" />
+   </padding>
+</AnchorPane>

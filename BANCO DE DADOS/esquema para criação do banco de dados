@@ -1,0 +1,68 @@
+CREATE DATABASE hotel_michels;
+USE hotel_michels;
+
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    senha VARCHAR(255) NOT NULL,
+    senha_hotel VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE hospedes (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    cpf VARCHAR(14) NOT NULL UNIQUE,
+    rg VARCHAR(20),
+    telefone VARCHAR(20),
+    endereco VARCHAR(150),
+    data_nascimento DATE
+);
+
+CREATE TABLE reservas (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    apartamento INT NOT NULL,
+    responsavel VARCHAR(100) NOT NULL,
+    telefone VARCHAR(20),
+    quant_hospedes INT NOT NULL,
+    preco_por_hospede DECIMAL(10,2) NOT NULL,
+    total_base DECIMAL(10,2) NOT NULL,
+    observacoes TEXT,
+    data_entrada DATE NOT NULL,
+    data_saida DATE NOT NULL,
+    total_consumo DECIMAL(10,2) DEFAULT 0.00,
+    total_geral DECIMAL(10,2) DEFAULT 0.00,
+    data_criacao TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE consumo (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    apartamento INT NOT NULL,
+    data_consumo DATE NOT NULL,
+    refrigerante INT DEFAULT 0,
+    agua_com_gas INT DEFAULT 0,
+    agua_sem_gas INT DEFAULT 0,
+    cerveja INT DEFAULT 0,
+    waffer INT DEFAULT 0,
+    bolacha INT DEFAULT 0,
+    salgadinho INT DEFAULT 0,
+    total DECIMAL(10,2) DEFAULT 0.00,
+    UNIQUE KEY uk_apartamento_data (apartamento, data_consumo)
+);
+
+CREATE TABLE despesas (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    data DATE NOT NULL,
+    descricao VARCHAR(100) NOT NULL,
+    valor DECIMAL(10,2) NOT NULL,
+    categoria VARCHAR(20) DEFAULT 'Outros'
+);
+
+DELIMITER //
+CREATE TRIGGER atualizar_total_geral
+BEFORE UPDATE ON reservas
+FOR EACH ROW
+BEGIN
+    SET NEW.total_geral = NEW.total_base + NEW.total_consumo;
+END//
+DELIMITER ;
